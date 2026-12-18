@@ -1,0 +1,3 @@
+# Estado das dimensoes (gerenciado pelos comandos /abrir e /fechar)
+nether-open: false
+end-open: false

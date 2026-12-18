@@ -1,0 +1,24 @@
+name: RTP
+version: 1.0.0
+main: com.rtp.RtpPlugin
+api-version: '26.3'
+description: RTP com menu (Overworld, Nether e End) e controle de dimensoes por admins.
+commands:
+  rtp:
+    description: Abre o menu de teleporte aleatorio.
+    usage: /rtp
+  abrir:
+    description: Abre uma dimensao para o RTP.
+    usage: /abrir <nether|end>
+    permission: rtp.admin
+  fechar:
+    description: Fecha uma dimensao para o RTP.
+    usage: /fechar <nether|end>
+    permission: rtp.admin
+permissions:
+  rtp.use:
+    description: Permite usar /rtp.
+    default: true
+  rtp.admin:
+    description: Permite usar /abrir e /fechar.
+    default: op
